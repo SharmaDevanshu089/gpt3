@@ -1,0 +1,20 @@
+Quiz 3: If conditions & loop
+Write a Rust program that:
+
+Takes a variable x (you choose the value).
+
+Prints "x is even" if x is even, or "x is odd" if not.
+
+Uses a for loop to print numbers from 1 to x inclusive.
+
+Example for x = 5:
+
+csharp
+Copy
+Edit
+x is odd
+1
+2
+3
+4
+5
